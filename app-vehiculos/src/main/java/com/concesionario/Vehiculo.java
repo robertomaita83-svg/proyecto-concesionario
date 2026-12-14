@@ -55,12 +55,6 @@ public class Vehiculo {
 
     @Override
     public String toString() {
-        return "Vehiculo{" +
-                "marca='" + marca + '\'' +
-                ", modelo='" + modelo + '\'' +
-                ", ano=" + ano +
-                ", chasis='" + chasis + '\'' +
-                ", precio=" + precio +
-                '}';
+        return marca + " " + modelo + " (" + ano + ") | Chasis: " + chasis + " | Precio: $" + precio;
     }
 }

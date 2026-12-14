@@ -1,2 +1,11 @@
 C:\progs\proyecto-concesionario\app-vehiculos\src\main\java\com\concesionario\App.java
+C:\progs\proyecto-concesionario\app-vehiculos\src\main\java\com\concesionario\DatoInvalidoException.java
+C:\progs\proyecto-concesionario\app-vehiculos\src\main\java\com\concesionario\LectorJsonVehiculos.java
+C:\progs\proyecto-concesionario\app-vehiculos\src\main\java\com\concesionario\LectorTxtVehiculos.java
+C:\progs\proyecto-concesionario\app-vehiculos\src\main\java\com\concesionario\LectorVehiculos.java
+C:\progs\proyecto-concesionario\app-vehiculos\src\main\java\com\concesionario\SalidaConsola.java
+C:\progs\proyecto-concesionario\app-vehiculos\src\main\java\com\concesionario\SalidaDatos.java
+C:\progs\proyecto-concesionario\app-vehiculos\src\main\java\com\concesionario\SalidaHtml.java
+C:\progs\proyecto-concesionario\app-vehiculos\src\main\java\com\concesionario\SalidaLog.java
+C:\progs\proyecto-concesionario\app-vehiculos\src\main\java\com\concesionario\ValidadorVehiculo.java
 C:\progs\proyecto-concesionario\app-vehiculos\src\main\java\com\concesionario\Vehiculo.java
