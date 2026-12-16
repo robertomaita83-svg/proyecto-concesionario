@@ -1,6 +1,8 @@
-package com.concesionario;
+package com.concesionario.aplicacion;
 
 import java.util.List;
+import com.concesionario.dominio.DatoInvalidoException;
+import com.concesionario.dominio.Vehiculo;
 
 public class ValidadorVehiculo {
 

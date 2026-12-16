@@ -1,4 +1,4 @@
-package com.concesionario;
+package com.concesionario.dominio;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 

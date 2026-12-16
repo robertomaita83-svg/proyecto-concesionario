@@ -1,7 +1,17 @@
 package com.concesionario;
 
+import com.concesionario.aplicacion.ValidadorVehiculo;
+import com.concesionario.dominio.LectorVehiculos;
+import com.concesionario.dominio.SalidaDatos;
+import com.concesionario.dominio.Vehiculo;
+import com.concesionario.infraestructura.LectorJsonVehiculos;
+import com.concesionario.infraestructura.LectorTxtVehiculos;
+import com.concesionario.infraestructura.SalidaConsola;
+import com.concesionario.infraestructura.SalidaHtml;
+import com.concesionario.infraestructura.SalidaLog;
 import java.util.List;
 import java.util.Scanner;
+import com.concesionario.dominio.DatoInvalidoException;
 
 public class App {
 

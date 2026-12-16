@@ -1,9 +1,11 @@
-package com.concesionario;
+package com.concesionario.infraestructura;
 
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.util.ArrayList;
 import java.util.List;
+import com.concesionario.dominio.LectorVehiculos;
+import com.concesionario.dominio.Vehiculo;
 
 public class LectorTxtVehiculos implements LectorVehiculos {
 

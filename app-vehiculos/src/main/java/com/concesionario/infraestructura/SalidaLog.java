@@ -1,9 +1,11 @@
-package com.concesionario;
+package com.concesionario.infraestructura;
 
 import java.io.FileWriter;
 import java.io.PrintWriter;
 import java.time.LocalDateTime;
 import java.util.List;
+import com.concesionario.dominio.SalidaDatos;
+import com.concesionario.dominio.Vehiculo;
 
 public class SalidaLog implements SalidaDatos {
     private final String rutaLog;

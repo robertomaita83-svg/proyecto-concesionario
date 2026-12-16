@@ -1,6 +1,8 @@
-package com.concesionario;
+package com.concesionario.infraestructura;
 
 import java.util.List;
+import com.concesionario.dominio.SalidaDatos;
+import com.concesionario.dominio.Vehiculo;
 
 public class SalidaConsola implements SalidaDatos {
 
