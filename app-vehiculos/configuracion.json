@@ -1,7 +1,7 @@
 {
   "tipoArchivo": "json",
   "nombreArchivo": "vehiculos.json",
-  "tipoSalida": "html",
+  "tipoSalida": "ventana",
   "nombreArchivoHTML": "salida_vehiculos.html",
   "nombrePlantillaHTML": "plantillaHTML.txt"
 }

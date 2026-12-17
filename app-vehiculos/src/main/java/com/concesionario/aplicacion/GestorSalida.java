@@ -6,7 +6,7 @@ import com.concesionario.dominio.Vehiculo;
 import com.concesionario.infraestructura.SalidaConsola;
 import com.concesionario.infraestructura.SalidaHtml;
 import com.concesionario.infraestructura.SalidaLog;
-
+import com.concesionario.presentacion.SalidaVentana;
 import java.util.List;
 
 public class GestorSalida {
@@ -22,6 +22,9 @@ public class GestorSalida {
 
         SalidaDatos salida;
         switch (tipo) {
+            case "ventana":
+                salida = new SalidaVentana();
+                break;
             case "html":
                 salida = new SalidaHtml(config.getNombreArchivoHTML());
                 break;

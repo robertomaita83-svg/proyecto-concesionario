@@ -14,3 +14,4 @@ com\concesionario\infraestructura\SalidaHtml.class
 com\concesionario\dominio\DatoInvalidoException.class
 com\concesionario\infraestructura\SalidaLog.class
 com\concesionario\infraestructura\LectorTxtVehiculos.class
+com\concesionario\presentacion\SalidaVentana.class
