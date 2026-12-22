@@ -1,0 +1,7 @@
+{
+  "tipoArchivo": "DB",
+  "nombreArchivo": "jdbc:mysql://localhost:3308/concesionariodb",
+  "tipoSalida": "consola",
+  "nombrePlantillaHTML": "",
+  "nombreArchivoHTML": ""
+}

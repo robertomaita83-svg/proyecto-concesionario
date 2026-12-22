@@ -15,7 +15,11 @@ public class App {
 
     public static void main(String[] args) {
         try {
-            Configuracion config = ConfiguracionServicio.cargar("configuracion.json");
+            String rutaConfig = (args.length > 0 && !args[0].isBlank())
+                    ? args[0]
+                    : "configuracion.json";
+
+            Configuracion config = ConfiguracionServicio.cargar(rutaConfig);
 
             LectorVehiculos lector = VehiculoRepositorioFactory.obtener(
                     config.getTipoArchivo(),
@@ -30,14 +34,14 @@ public class App {
                     validador.validarVehiculo(v);
                     vehiculosValidos.add(v);
                 } catch (Exception e) {
-                    System.err.println("Vehículo descartado -> " + e.getMessage());
+                    System.out.println("Vehículo descartado -> " + e.getMessage());
                 }
             }
 
             GestorSalida gestorSalida = new GestorSalida(config);
             gestorSalida.mostrar(vehiculosValidos);
         } catch (Exception e) {
-            System.err.println("Error en la aplicación: " + e.getMessage());
+            System.out.println("Error en la aplicación: " + e.getMessage());
             e.printStackTrace();
         }
     }
