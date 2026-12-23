@@ -1,3 +1,5 @@
 classpath:C:\Users\Windows 11\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.2\jackson-databind-2.18.2.jar	1658755:1732756356000
 classpath:C:\Users\Windows 11\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.2\jackson-annotations-2.18.2.jar	78494:1732754140000
 classpath:C:\Users\Windows 11\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.2\jackson-core-2.18.2.jar	597807:1732755405000
+classpath:C:\Users\Windows 11\.m2\repository\com\mysql\mysql-connector-j\8.0.33\mysql-connector-j-8.0.33.jar	2481560:1681683093000
+classpath:C:\Users\Windows 11\.m2\repository\com\google\protobuf\protobuf-java\3.21.9\protobuf-java-3.21.9.jar	1671409:1666818740000

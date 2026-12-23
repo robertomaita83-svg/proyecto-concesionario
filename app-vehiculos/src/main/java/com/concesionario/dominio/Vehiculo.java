@@ -1,60 +1,40 @@
 package com.concesionario.dominio;
 
-import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
-
-@JsonIgnoreProperties(ignoreUnknown = true)
 public class Vehiculo {
+    private String codigo;
     private String marca;
     private String modelo;
     private int ano;
-    private String chasis;
     private double precio;
+    private String chasis;
 
     public Vehiculo() {
     }
 
-    public String getMarca() {
-        return marca;
-    }
-
-    public void setMarca(String marca) {
+    public Vehiculo(String codigo, String marca, String modelo, int ano, double precio, String chasis) {
+        this.codigo = codigo;
         this.marca = marca;
-    }
-
-    public String getModelo() {
-        return modelo;
-    }
-
-    public void setModelo(String modelo) {
         this.modelo = modelo;
-    }
-
-    public int getAno() {
-        return ano;
-    }
-
-    public void setAno(int ano) {
         this.ano = ano;
-    }
-
-    public String getChasis() {
-        return chasis;
-    }
-
-    public void setChasis(String chasis) {
+        this.precio = precio;
         this.chasis = chasis;
     }
 
-    public double getPrecio() {
-        return precio;
-    }
+    public String getCodigo() { return codigo; }
+    public void setCodigo(String codigo) { this.codigo = codigo; }
 
-    public void setPrecio(double precio) {
-        this.precio = precio;
-    }
+    public String getMarca() { return marca; }
+    public void setMarca(String marca) { this.marca = marca; }
 
-    @Override
-    public String toString() {
-        return marca + " " + modelo + " (" + ano + ") | Chasis: " + chasis + " | Precio: $" + precio;
-    }
+    public String getModelo() { return modelo; }
+    public void setModelo(String modelo) { this.modelo = modelo; }
+
+    public int getAno() { return ano; }
+    public void setAno(int ano) { this.ano = ano; }
+
+    public double getPrecio() { return precio; }
+    public void setPrecio(double precio) { this.precio = precio; }
+
+    public String getChasis() { return chasis; }
+    public void setChasis(String chasis) { this.chasis = chasis; }
 }

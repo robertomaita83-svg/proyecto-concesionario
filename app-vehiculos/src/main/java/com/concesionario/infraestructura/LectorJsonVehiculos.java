@@ -1,18 +1,19 @@
 package com.concesionario.infraestructura;
 
-import com.fasterxml.jackson.core.type.TypeReference;
-import com.fasterxml.jackson.databind.ObjectMapper;
-import java.io.File;
-import java.util.List;
 import com.concesionario.dominio.LectorVehiculos;
 import com.concesionario.dominio.Vehiculo;
+import java.util.ArrayList;
+import java.util.List;
 
 public class LectorJsonVehiculos implements LectorVehiculos {
-    private final ObjectMapper mapper = new ObjectMapper();
 
     @Override
-    public List<Vehiculo> leer(String rutaArchivo) throws Exception {
-        File archivo = new File(rutaArchivo);
-        return mapper.readValue(archivo, new TypeReference<List<Vehiculo>>() {});
+    public List<Vehiculo> leer(String ruta) {
+        return new ArrayList<>();
+    }
+
+    @Override
+    public boolean grabar(Vehiculo vehiculo) {
+        return false;
     }
 }
